@@ -47,15 +47,11 @@ movie-website/
    ```
 4. Open `index.html` in Google Chrome (or use the Live Server extension in VS Code).
 
-## 📸 Screenshots
-
-_Add screenshots of your home page and details page here._
-
 ## 🙏 Credits
 
 Movie data provided by [TMDB](https://www.themoviedb.org/). This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ## 👩‍💻 Author
 
-**YOUR NAME**
-GitHub: [@yourusername](https://github.com/yourusername)
+Nabila Gull
+GitHub: (https://github.com/gull-Eng)
