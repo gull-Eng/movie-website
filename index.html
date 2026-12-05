@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineBloom | Movies</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-clapperboard"></i> Cine<span>Bloom</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    <nav id="navLinks" class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#trending">Trending</a>
+      <a href="#genres">Genres</a>
+      <a href="#movies">All Movies</a>
+      <a href="#footer">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="tag">✨ Your cozy movie corner</p>
+      <h1>Find Your Next <span>Favorite</span> Movie</h1>
+      <p class="hero-text">Browse trending films, explore genres and discover stories you will love.</p>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Search movies by name..." />
+      </div>
+      <a href="#trending" class="btn">Explore Now</a>
+    </div>
+  </section>
+
+  <!-- TRENDING -->
+  <section id="trending" class="section">
+    <h2 class="title">🔥 Trending <span>Now</span></h2>
+    <div class="row" id="trendingRow"></div>
+  </section>
+
+  <!-- GENRES + ALL MOVIES -->
+  <section id="genres" class="section alt">
+    <h2 class="title">Browse by <span>Genre</span></h2>
+    <div class="genres" id="genreButtons">
+      <button class="genre active" data-genre="All">All</button>
+      <button class="genre" data-genre="Action">💥 Action</button>
+      <button class="genre" data-genre="Comedy">😂 Comedy</button>
+      <button class="genre" data-genre="Horror">👻 Horror</button>
+      <button class="genre" data-genre="Sci-Fi">🚀 Sci-Fi</button>
+      <button class="genre" data-genre="Drama">🎭 Drama</button>
+      <button class="genre" data-genre="Romance">💖 Romance</button>
+    </div>
+
+    <h2 class="title" id="movies">All <span>Movies</span></h2>
+    <div class="grid" id="movieGrid"></div>
+    <p class="no-result" id="noResult">No movies found 🥺 Try another name.</p>
+
+    <!-- NEW: Load More button -->
+    <button class="btn more" id="loadMore">Load More</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div>
+        <h3 class="logo"><i class="fa-solid fa-clapperboard"></i> Cine<span>Bloom</span></h3>
+        <p>A pretty little place to explore movies.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#trending">Trending</a>
+        <a href="#genres">Genres</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><i class="fa-solid fa-envelope"></i> youremail@gmail.com</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="copy">© 2026 CineBloom. Made with 💖 | Movie data provided by TMDB.</p>
+  </footer>
+
+  <!-- CHANGED: config.js first, then script.js (movies.js removed) -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
